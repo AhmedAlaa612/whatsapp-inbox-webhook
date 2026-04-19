@@ -123,7 +123,6 @@ export default function Dashboard() {
           </div>
           <div>
             <h1 className="font-semibold text-sm text-white">WhatsApp Inbox</h1>
-            <p className="text-xs text-white/30">Next Scholar Summit</p>
           </div>
         </div>
 
