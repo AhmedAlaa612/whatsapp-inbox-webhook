@@ -1,4 +1,4 @@
-# WhatsApp Inbox — Next Scholar Summit
+# WhatsApp Inbox
 
 A WhatsApp dashboard to view and reply to messages.
 
@@ -13,11 +13,11 @@ npm install
 
 ### 2. Fill in your `.env.local`
 ```
-NEXT_PUBLIC_SUPABASE_URL=        ← from Supabase project settings
-NEXT_PUBLIC_SUPABASE_ANON_KEY=   ← from Supabase project settings > API
-WHATSAPP_TOKEN=                  ← from Meta Developer portal
-PHONE_NUMBER_ID=                 ← from Meta Developer portal > WhatsApp > API Setup
-WHATSAPP_VERIFY_TOKEN=           ← any random string e.g. "scholarsummit2025"
+NEXT_PUBLIC_SUPABASE_URL=      
+NEXT_PUBLIC_SUPABASE_ANON_KEY=   
+WHATSAPP_TOKEN=  
+PHONE_NUMBER_ID=                 
+WHATSAPP_VERIFY_TOKEN=           ← any random string
 ```
 
 ### 3. Create Supabase tables
